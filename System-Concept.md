@@ -1,7 +1,7 @@
 # Concept of Operation (ConOps)
 The following concept of operation (ConOps) provides a broad description of how the system is envisioned to operate.  It is intended to provide some level of guidance without dictating a solution.
 ## ConOps Illustration
-![ConOps Illustration](https://marq-my.sharepoint.com/:i:/g/personal/dana_cook_marquette_edu/EegRnEWFuB5PsLnf7AwKtyAB_ZEdk7fKkiCls5ICDKqvEw?e=UDKdKw)
+[ConOps Illustration](https://marq-my.sharepoint.com/:i:/g/personal/dana_cook_marquette_edu/EegRnEWFuB5PsLnf7AwKtyAB_ZEdk7fKkiCls5ICDKqvEw?e=3YVmHI)
 
 ## ConOps Description
 Individuals arrive at the site and complete the pre-registration process on their own personal device (1a) or at a designated pre-registration station (1b).  The pre-registration process will generate a QR code that the individual will use to present their information to Registration + Admission.  Once pre-registration is complete, individuals may line up for Registration + Admission (2).  Registration + Admission will scan the individual’s QR code and confirm the information is correct before accepting the information for entry into the central database (this ensures restricted access and quality control).  Once admitted, the individual will proceed to the Treatment / Processing area (3).  During Treatment / Processing, a vaccine may be administered (for example) and the clinical personnel may again use the individual’s QR code to access the corresponding record and update it with an appropriate annotation.  After Treatment / Processing, the individual will proceed to the Discharge area to be discharged (4).  A printed QR code may be retained for disposal (or to serve as back-up documentation of who was processed).
@@ -47,7 +47,7 @@ This scenario assumes that the patient has successfully completed and passed the
 * The system updates the patient’s status to DISCHARGED.
 # Context Diagram
 The context diagram included below provides a holistic overview of the system’s interactions with primary external entities (entities with which the system will interact).
-![Context Diagram](https://marq-my.sharepoint.com/:i:/g/personal/dana_cook_marquette_edu/Ee7ozz6_QqxDujxP2tyVYvYBivC_xe8f5sOESD9Cd902mg?e=anu2CL)
 
+[Context Diagram](https://marq-my.sharepoint.com/:i:/g/personal/dana_cook_marquette_edu/Ee7ozz6_QqxDujxP2tyVYvYBivC_xe8f5sOESD9Cd902mg?e=xZ10GG)
 
 
